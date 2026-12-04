@@ -18,6 +18,9 @@ import { useEffect } from "react";
 import "../../global.css";
 
 SplashScreen.preventAutoHideAsync();
+export const unstable_settings = {
+  initialRouteName: "(tabs)",
+};
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
