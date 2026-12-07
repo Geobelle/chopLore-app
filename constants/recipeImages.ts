@@ -4,10 +4,11 @@ import efo from "@/assets/recipeImages/efo.jpg";
 import egusi from "@/assets/recipeImages/egusi.jpg";
 import jollof from "@/assets/recipeImages/jollof.jpg";
 import moimoi from "@/assets/recipeImages/moi-moi.jpg";
+import jollof2 from "@/assets/recipeImages/nigerian-jollof-rice-with-grilled-chicken-and-fresh-onion-salad-stock-8k-photo.jpg";
 import ofada from "@/assets/recipeImages/ofada.jpg";
 import ohaSoup from "@/assets/recipeImages/ohaSoup.jpg";
 import tuwo from "@/assets/recipeImages/tuwo.jpg";
-import yamPorridge from "@/assets/recipeImages/yam-porridge.jpg";
+import yamPorridge from "@/assets/recipeImages/yam-porriage.jpg";
 
 export default {
   akara,
@@ -20,4 +21,5 @@ export default {
   moimoi,
   ohaSoup,
   tuwo,
+  jollof2,
 };

@@ -1,5 +1,11 @@
 import recipeImages from "./recipeImages";
 
+import profile from "@/assets/images/profile.jpg";
+
+export default {
+  profile,
+};
+
 export const recipes = [
   {
     id: "egusi-soup",
@@ -9,7 +15,8 @@ export const recipes = [
     prepTime: "45 mins",
     servingSize: "4 servings",
     image: recipeImages.egusi,
-    category: "dinner",
+    category: "soups",
+    region: "Multiple Regions",
     ingredients: [
       { id: "egusi", name: "Ground egusi", quantity: "2 cups" },
       { id: "crayfish", name: "Ground crayfish", quantity: "3 tbsp" },
@@ -59,13 +66,14 @@ export const recipes = [
 
   {
     id: "jollof-rice",
-    name: "Nigerian Jollof Rice",
+    name: "Jollof Rice",
     description:
       "A beloved West African rice dish cooked in a rich tomato and pepper sauce with aromatic spices. Known for its smoky flavour and vibrant red colour.",
     prepTime: "50 mins",
     servingSize: "5 servings",
     image: recipeImages.jollof,
-    category: "dinner",
+    category: "rice dishes",
+    region: "Multiple Regions",
     ingredients: [
       { id: "rice", name: "Long-grain parboiled rice", quantity: "3 cups" },
       { id: "tomatoes", name: "Fresh tomatoes", quantity: "5" },
@@ -126,7 +134,8 @@ export const recipes = [
     prepTime: "55 mins",
     servingSize: "4 servings",
     image: recipeImages.ohaSoup,
-    category: "dinner",
+    category: "soups",
+    region: "South East",
     ingredients: [
       { id: "oha", name: "Fresh oha leaves", quantity: "2 cups" },
       { id: "cocoyam", name: "Cocoyam", quantity: "5 small pieces" },
@@ -182,7 +191,8 @@ export const recipes = [
     prepTime: "40 mins",
     servingSize: "4 servings",
     image: recipeImages.efo,
-    category: "dinner",
+    category: "soups",
+    region: "South West",
     ingredients: [
       { id: "spinach", name: "Spinach or ugu", quantity: "4 cups" },
       { id: "pepper", name: "Red bell peppers", quantity: "3" },
@@ -229,7 +239,8 @@ export const recipes = [
     prepTime: "60 mins",
     servingSize: "4 servings",
     image: recipeImages.ofada,
-    category: "dinner",
+    category: "rice dishes",
+    region: "South West",
     ingredients: [
       { id: "ofada-rice", name: "Ofada rice", quantity: "3 cups" },
       { id: "green-pepper", name: "Green bell peppers", quantity: "5" },
@@ -279,7 +290,8 @@ export const recipes = [
     prepTime: "35 mins",
     servingSize: "4 servings",
     image: recipeImages.akara,
-    category: "breakfast",
+    category: "bean dishes",
+    region: "South West",
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
       { id: "onion", name: "Onion", quantity: "1 medium" },
@@ -317,7 +329,8 @@ export const recipes = [
     prepTime: "60 mins",
     servingSize: "5 servings",
     image: recipeImages.moimoi,
-    category: "breakfast",
+    category: "bean dishes",
+    region: "South West",
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
       { id: "pepper", name: "Red bell pepper", quantity: "1" },
@@ -366,7 +379,8 @@ export const recipes = [
     prepTime: "60 mins",
     servingSize: "4 servings",
     image: recipeImages.bangaSoup,
-    category: "dinner",
+    category: "soups",
+    region: "South South",
     ingredients: [
       { id: "palm-fruit", name: "Palm fruit extract", quantity: "1 litre" },
       { id: "catfish", name: "Fresh catfish", quantity: "1 medium" },
@@ -413,7 +427,8 @@ export const recipes = [
     prepTime: "35 mins",
     servingSize: "4 servings",
     image: recipeImages.tuwo,
-    category: "dinner",
+    category: "swallows",
+    region: "North West",
     ingredients: [
       { id: "rice", name: "Short-grain rice", quantity: "2 cups" },
       { id: "water", name: "Water", quantity: "5 cups" },
@@ -454,7 +469,8 @@ export const recipes = [
     prepTime: "40 mins",
     servingSize: "4 servings",
     image: recipeImages.yamPorridge,
-    category: "lunch",
+    category: "yam dishes",
+    region: "South West",
     ingredients: [
       { id: "yam", name: "White yam", quantity: "1 medium tuber" },
       { id: "pepper", name: "Red bell pepper", quantity: "2" },
@@ -496,7 +512,7 @@ export const quickLore = [
     ethnicGroup: "Igbo",
     title: "A taste of Igbo tradition",
     description:
-      "Oha soup, also known as ora soup, is a traditional Igbo delicacy made with tender oha leaves, cocoyam thickener, palm oil and assorted meat. It is especially associated with southeastern Nigerian home cooking and celebrations.",
+      "Oha soup, also known as ora soup. It is especially associated with southeastern Nigerian home cooking and celebrations.",
     facts: [
       "Oha leaves are traditionally hand-torn rather than sliced with a knife.",
       "Cocoyam is commonly used to give the soup its rich, thick consistency.",
@@ -507,6 +523,7 @@ export const quickLore = [
     didYouKnow:
       "The distinctive leaves used in Oha soup are known for their delicate texture and unique aroma.",
     image: recipeImages.ohaSoup,
+    time: "5 mins read",
   },
 
   {
@@ -527,6 +544,7 @@ export const quickLore = [
     didYouKnow:
       "The distinctive aroma and slightly chewy texture are part of what makes Ofada rice recognisable.",
     image: recipeImages.ofada,
+    time: "5 mins read",
   },
 
   {
@@ -536,7 +554,7 @@ export const quickLore = [
     ethnicGroup: "Hausa",
     title: "A northern Nigerian staple",
     description:
-      "Tuwo Shinkafa is a soft, thick rice-based swallow popular in northern Nigeria. Made by cooking and mashing rice into a smooth dough, it is commonly enjoyed with soups such as miyan kuka and miyan taushe.",
+      "Tuwo Shinkafa is a soft, thick rice-based swallow popular in northern Nigeria. it is commonly enjoyed with soups such as miyan kuka and miyan taushe.",
     facts: [
       "The name comes from Hausa, with 'tuwo' referring to a soft food dough and 'shinkafa' meaning rice.",
       "It is traditionally eaten by hand alongside soup.",
@@ -547,6 +565,7 @@ export const quickLore = [
     didYouKnow:
       "Unlike regular steamed rice, Tuwo Shinkafa is cooked until very soft and worked into a smooth, mouldable consistency.",
     image: recipeImages.tuwo,
+    time: "5 mins read",
   },
 
   {
@@ -567,5 +586,49 @@ export const quickLore = [
     didYouKnow:
       "The Urhobo version is traditionally paired with a smooth, stretchy starch known as usi.",
     image: recipeImages.bangaSoup,
+    time: "5 mins read",
   },
+  {
+    id: "jollof-rice-lore",
+    dishName: "Jollof Rice",
+    region: "mutiple",
+    ethnicGroup: "Pan-Nigerian",
+    title: "The Rice That Brings Everyone Together",
+    description:
+      "Jollof rice is one of West Africa's most celebrated dishes, in Nigeria, it holds a special place in the country's food culture.",
+    facts: [
+      "Jollof rice is enjoyed across several West African countries, including Nigeria, Ghana, Senegal, and The Gambia.",
+      "Its name is commonly linked to the Wolof people and the historical Jolof Empire in the Senegambia region.",
+      "Nigerian party jollof is especially loved for its smoky flavour, traditionally associated with cooking over firewood.",
+      "The friendly rivalry between Nigerian and Ghanaian jollof has become a popular part of West African food culture.",
+    ],
+    culturalSignificance:
+      "In Nigeria, jollof rice is more than just a meal. It is a familiar sight at weddings, birthdays, festivals, and family celebrations. Preparing a large pot of jollof is often part of bringing people together, and no celebration feels quite complete without it.",
+    didYouKnow:
+      "The smoky flavour of Nigerian party jollof is often called 'party jollof' flavour, and many people believe it comes from the rice slightly toasting at the bottom of the cooking pot.",
+    image1: recipeImages.jollof,
+    image2: recipeImages.jollof2,
+    time: "5 mins read",
+  },
+];
+
+export const recipeCategories = [
+  "soups",
+  "rice dishes",
+  "swallows",
+  "bean dishes",
+  "yam dishes",
+  "stews & sauces",
+  "snacks",
+  "drinks",
+];
+
+export const nigerianRegions = [
+  "North Central",
+  "North East",
+  "North West",
+  "South East",
+  "South South",
+  "South West",
+  "Multiple Regions",
 ];
