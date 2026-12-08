@@ -10,7 +10,7 @@ module.exports = {
         secondary: "#C77B50",
         background: "#FDFCFB",
         surface: "#FFFFFF",
-        card: "#F0E2D2",
+        card: "#F8F3EC",
         mustard: "#D5A33D",
         olive: "#78815A",
         text: "#49352D",

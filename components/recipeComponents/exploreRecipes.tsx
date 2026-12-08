@@ -1,0 +1,71 @@
+import { Ionicons } from "@expo/vector-icons";
+import { useState } from "react";
+import { FlatList, Text, View } from "react-native";
+import { recipes } from "../../constants/staticData";
+import Recents from "../homeComponents/recentRecipes";
+import FeaturedRecipe from "./featuredRecipe";
+import QuickCartegories from "./quickCategories";
+
+const ExploreRecipes = () => {
+  const [randomRecents] = useState(() =>
+    [...recipes].sort(() => Math.random() - 0.5).slice(0, 5),
+  );
+  const [popularRecipe] = useState(() =>
+    [...recipes].sort(() => Math.random() - 0.5).slice(0, 2),
+  );
+
+  return (
+    <View>
+      <View className="flex-row items-center h-14 px-4 border border-card rounded-2xl bg-surface mt-2 gap-3">
+        <Ionicons name="search" size={24} color="#873F30" />
+
+        <Text className="text-sm font-body text-[#B7B7B7]">
+          Search ChopLore
+        </Text>
+      </View>
+      <FeaturedRecipe />
+      <QuickCartegories />
+      <View className="flex-row items-center justify-between mb-4 mt-10">
+        <Text className="text-2xl font-heading-bold text-text">
+          Recent Recipes
+        </Text>
+
+        <View className="flex-row items-center gap-1">
+          <Text className="font-body-medium text-primary">view all</Text>
+          <Ionicons name="arrow-forward" size={24} color="#873F30" />
+        </View>
+      </View>
+
+      <FlatList
+        data={randomRecents}
+        renderItem={({ item }) => <Recents {...item} />}
+        keyExtractor={(item) => item.id}
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={{ gap: 12 }}
+      />
+
+      <View className="flex-row items-center justify-between mb-4 mt-10">
+        <Text className="text-2xl font-heading-bold text-text">
+          Popular Recipes
+        </Text>
+
+        <View className="flex-row items-center gap-1">
+          <Text className="font-body-medium text-primary">view all</Text>
+          <Ionicons name="arrow-forward" size={24} color="#873F30" />
+        </View>
+      </View>
+
+      <FlatList
+        data={popularRecipe}
+        renderItem={({ item }) => <Recents {...item} />}
+        keyExtractor={(item) => item.id}
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={{ gap: 12, marginBottom: 40 }}
+      />
+    </View>
+  );
+};
+
+export default ExploreRecipes;

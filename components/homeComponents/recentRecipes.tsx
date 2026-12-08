@@ -36,7 +36,7 @@ const Recents = ({ id, name, category, image, region }: ReciepeDetails) => {
       {/* Recipe details */}
       <View className="py-3 px-2  flex-row  justify-between">
         <View>
-          <Text className="font-heading-medium text-text text-base flex-1">
+          <Text className="font-heading-medium w-2/3 text-text text-base flex-1">
             {name}
           </Text>
           <View>
