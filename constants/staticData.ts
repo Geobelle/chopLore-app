@@ -16,7 +16,7 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.egusi,
     category: "soups",
-    region: "Multiple Regions",
+    region: ["South East", "South South", "South West"],
     mealType: "Breakfast",
     dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
@@ -75,7 +75,14 @@ export const recipes = [
     servingSize: "5 servings",
     image: recipeImages.jollof,
     category: "rice dishes",
-    region: "Multiple Regions",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     mealType: "Lunch",
     dietaryTags: ["Contains Meat", "Dairy-Free", "Gluten-Free"],
     ingredients: [
@@ -537,7 +544,14 @@ export const recipes = [
     image: recipeImages.eba,
     category: "swallows",
     mealType: "Lunch",
-    region: "Nationwide",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "garri", name: "White garri", quantity: "2 cups" },
@@ -601,7 +615,14 @@ export const recipes = [
     image: recipeImages.zobo,
     category: "drinks",
     mealType: "Drinks",
-    region: "Nationwide",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "hibiscus", name: "Dried hibiscus leaves", quantity: "2 cups" },
@@ -636,7 +657,7 @@ export const recipes = [
     image: recipeImages.kununAya,
     category: "drinks",
     mealType: "Drinks",
-    region: "North",
+    region: ["North Central", "North East", "North West"],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "tiger-nuts", name: "Tiger nuts", quantity: "2 cups" },
@@ -675,7 +696,14 @@ export const recipes = [
     image: recipeImages.puffPuff,
     category: "snacks",
     mealType: "Snacks",
-    region: "Nationwide",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free"],
     ingredients: [
       { id: "flour", name: "All-purpose flour", quantity: "3 cups" },
@@ -717,7 +745,14 @@ export const recipes = [
     image: recipeImages.chinChin,
     category: "snacks",
     mealType: "Snacks",
-    region: "Nationwide",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     dietaryTags: ["Vegetarian", "Contains Eggs", "Contains Dairy"],
     ingredients: [
       { id: "flour", name: "All-purpose flour", quantity: "4 cups" },
@@ -810,7 +845,14 @@ export const recipes = [
     image: recipeImages.tomatoStew,
     category: "stews & sauces",
     mealType: "Dinner",
-    region: "Nationwide",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "tomatoes", name: "Fresh tomatoes", quantity: "8 medium" },
@@ -858,7 +900,7 @@ export const recipes = [
     image: recipeImages.suya,
     category: "grills & roast",
     mealType: "Snacks",
-    region: "North",
+    region: ["North Central", "North East", "North West"],
     dietaryTags: ["Contains Meat", "Contains Groundnuts", "Dairy-Free"],
     ingredients: [
       { id: "beef", name: "Beef", quantity: "500g" },
@@ -939,7 +981,7 @@ export const quickLore = [
   {
     id: "oha-soup-lore",
     dishName: "Oha Soup",
-    region: "Southeastern Nigeria",
+    region: "South East",
     ethnicGroup: "Igbo",
     title: "A taste of Igbo tradition",
     description:
@@ -960,7 +1002,7 @@ export const quickLore = [
   {
     id: "ofada-rice-lore",
     dishName: "Ofada Rice",
-    region: "Southwestern Nigeria",
+    region: "South West",
     ethnicGroup: "Yoruba",
     title: "The pride of local rice",
     description:
@@ -981,7 +1023,7 @@ export const quickLore = [
   {
     id: "tuwo-shinkafa-lore",
     dishName: "Tuwo Shinkafa",
-    region: "Northern Nigeria",
+    region: ["North Central", "North East", "North West"],
     ethnicGroup: "Hausa",
     title: "A northern Nigerian staple",
     description:
@@ -1002,7 +1044,7 @@ export const quickLore = [
   {
     id: "banga-soup-lore",
     dishName: "Banga Soup",
-    region: "Niger Delta",
+    region: "South South",
     ethnicGroup: "Urhobo and Itsekiri",
     title: "The richness of the Niger Delta",
     description:
@@ -1022,7 +1064,14 @@ export const quickLore = [
   {
     id: "jollof-rice-lore",
     dishName: "Jollof Rice",
-    region: "mutiple",
+    region: [
+      "North Central",
+      "North East",
+      "North West",
+      "South East",
+      "South South",
+      "South West",
+    ],
     ethnicGroup: "Pan-Nigerian",
     title: "The Rice That Brings Everyone Together",
     description:
