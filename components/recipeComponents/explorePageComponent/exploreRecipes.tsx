@@ -1,8 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useState } from "react";
 import { FlatList, Text, View } from "react-native";
-import { recipes } from "../../constants/staticData";
-import Recents from "../homeComponents/recentRecipes";
+import { recipes } from "../../../constants/staticData";
+import Recents from "../../homeComponents/recentRecipes";
+import RecipesBydietary from "../recipesByCategoryPageComponent/recipesBydietary";
 import FeaturedRecipe from "./featuredRecipe";
 import QuickCartegories from "./quickCategories";
 
@@ -62,8 +63,9 @@ const ExploreRecipes = () => {
         keyExtractor={(item) => item.id}
         horizontal
         showsHorizontalScrollIndicator={false}
-        contentContainerStyle={{ gap: 12, marginBottom: 40 }}
+        contentContainerStyle={{ gap: 12, marginBottom: 0 }}
       />
+      <RecipesBydietary />
     </View>
   );
 };

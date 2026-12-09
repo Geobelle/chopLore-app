@@ -1,5 +1,5 @@
 import { Image, Pressable, Text, View } from "react-native";
-import icons from "../../constants/icons";
+import icons from "../../../constants/icons";
 
 const category = [
   { name: "Soups", id: "soups", image: icons.soup },

@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import ExploreRecipes from "../../../../components/recipeComponents/exploreRecipes";
+import ExploreRecipes from "../../../../components/recipeComponents/explorePageComponent/exploreRecipes";
 import RecipeCategory from "../../../../components/recipeComponents/recipePageCategory";
-import RecipesByCategory from "../../../../components/recipeComponents/recipesByCategory";
-import RecipesByRegion from "../../../../components/recipeComponents/recipesByRegion";
+import RecipesByCategory from "../../../../components/recipeComponents/recipesByCategoryPageComponent/recipesByCategory";
+import RecipesByRegion from "../../../../components/recipeComponents/recipesByRegionPageComponents/recipesByRegion";
 
 export default function Recipes() {
   const [specificCategory, setSpecificCategory] = useState("explore");

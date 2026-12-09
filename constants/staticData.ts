@@ -17,6 +17,8 @@ export const recipes = [
     image: recipeImages.egusi,
     category: "soups",
     region: "Multiple Regions",
+    mealType: "Breakfast",
+    dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "egusi", name: "Ground egusi", quantity: "2 cups" },
       { id: "crayfish", name: "Ground crayfish", quantity: "3 tbsp" },
@@ -74,6 +76,8 @@ export const recipes = [
     image: recipeImages.jollof,
     category: "rice dishes",
     region: "Multiple Regions",
+    mealType: "Lunch",
+    dietaryTags: ["Contains Meat", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "rice", name: "Long-grain parboiled rice", quantity: "3 cups" },
       { id: "tomatoes", name: "Fresh tomatoes", quantity: "5" },
@@ -134,8 +138,10 @@ export const recipes = [
     prepTime: "55 mins",
     servingSize: "4 servings",
     image: recipeImages.ohaSoup,
+    mealType: "Dinner",
     category: "soups",
     region: "South East",
+    dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "oha", name: "Fresh oha leaves", quantity: "2 cups" },
       { id: "cocoyam", name: "Cocoyam", quantity: "5 small pieces" },
@@ -192,7 +198,9 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.efo,
     category: "soups",
+    mealType: "Dinner",
     region: "South West",
+    dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "spinach", name: "Spinach or ugu", quantity: "4 cups" },
       { id: "pepper", name: "Red bell peppers", quantity: "3" },
@@ -240,7 +248,14 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.ofada,
     category: "rice dishes",
+    mealType: "Lunch",
     region: "South West",
+    dietaryTags: [
+      "Contains Meat",
+      "Contains Eggs",
+      "Dairy-Free",
+      "Gluten-Free",
+    ],
     ingredients: [
       { id: "ofada-rice", name: "Ofada rice", quantity: "3 cups" },
       { id: "green-pepper", name: "Green bell peppers", quantity: "5" },
@@ -291,7 +306,9 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.akara,
     category: "bean dishes",
+    mealType: "Breakfast",
     region: "South West",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
       { id: "onion", name: "Onion", quantity: "1 medium" },
@@ -330,7 +347,9 @@ export const recipes = [
     servingSize: "5 servings",
     image: recipeImages.moimoi,
     category: "bean dishes",
+    mealType: "Breakfast",
     region: "South West",
+    dietaryTags: ["Seafood", "Contains Eggs", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
       { id: "pepper", name: "Red bell pepper", quantity: "1" },
@@ -380,7 +399,9 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.bangaSoup,
     category: "soups",
+    mealType: "Dinner",
     region: "South South",
+    dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "palm-fruit", name: "Palm fruit extract", quantity: "1 litre" },
       { id: "catfish", name: "Fresh catfish", quantity: "1 medium" },
@@ -428,7 +449,9 @@ export const recipes = [
     servingSize: "4 servings",
     image: recipeImages.tuwo,
     category: "swallows",
+    mealType: "Dinner",
     region: "North West",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "rice", name: "Short-grain rice", quantity: "2 cups" },
       { id: "water", name: "Water", quantity: "5 cups" },
@@ -469,8 +492,10 @@ export const recipes = [
     prepTime: "40 mins",
     servingSize: "4 servings",
     image: recipeImages.yamPorridge,
-    category: "yam dishes",
+    category: "tuber dishes",
+    mealType: "Lunch",
     region: "South West",
+    dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "yam", name: "White yam", quantity: "1 medium tuber" },
       { id: "pepper", name: "Red bell pepper", quantity: "2" },
@@ -500,6 +525,412 @@ export const recipes = [
       { id: "7", name: "Add smoked fish and gently stir." },
       { id: "8", name: "Mash a few yam pieces to thicken the porridge." },
       { id: "9", name: "Add ugu leaves, simmer briefly and serve warm." },
+    ],
+  },
+  {
+    id: "eba",
+    name: "Eba (Garri)",
+    description:
+      "A popular Nigerian swallow made from processed cassava granules mixed with hot water. Eba is a staple enjoyed with different Nigerian soups.",
+    prepTime: "10 mins",
+    servingSize: "2 servings",
+    image: recipeImages.eba,
+    category: "swallows",
+    mealType: "Lunch",
+    region: "Nationwide",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "garri", name: "White garri", quantity: "2 cups" },
+      { id: "water", name: "Hot water", quantity: "2 cups" },
+    ],
+    Preparation: [
+      { id: "1", name: "Bring water to a boil." },
+      { id: "2", name: "Pour the garri into a clean bowl." },
+      { id: "3", name: "Gradually add hot water while stirring." },
+      { id: "4", name: "Mix thoroughly until smooth and firm." },
+      {
+        id: "5",
+        name: "Mould into portions and serve with your preferred Nigerian soup.",
+      },
+    ],
+  },
+
+  {
+    id: "amala",
+    name: "Amala",
+    description:
+      "A traditional Yoruba swallow made from yam flour, known for its smooth texture and deep brown colour. It is commonly enjoyed with ewedu, gbegiri and assorted stew.",
+    prepTime: "15 mins",
+    servingSize: "3 servings",
+    image: recipeImages.amala,
+    category: "swallows",
+    mealType: "Lunch",
+    region: "South West",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "yam-flour", name: "Yam flour (Elubo)", quantity: "2 cups" },
+      { id: "water", name: "Water", quantity: "3 cups" },
+    ],
+    Preparation: [
+      { id: "1", name: "Bring water to a boil in a pot." },
+      {
+        id: "2",
+        name: "Reserve a little hot water and gradually add yam flour.",
+      },
+      { id: "3", name: "Stir continuously with a wooden spoon." },
+      { id: "4", name: "Add reserved water if the mixture becomes too thick." },
+      { id: "5", name: "Continue stirring until smooth and stretchy." },
+      { id: "6", name: "Cover and allow to steam briefly." },
+      {
+        id: "7",
+        name: "Serve warm with ewedu, gbegiri or your preferred soup.",
+      },
+    ],
+  },
+
+  // =========================
+  // DRINKS
+  // =========================
+  {
+    id: "zobo",
+    name: "Zobo Drink",
+    description:
+      "A refreshing Nigerian hibiscus drink prepared with dried hibiscus petals, pineapple, ginger and aromatic spices. It is enjoyed chilled across the country.",
+    prepTime: "40 mins",
+    servingSize: "6 servings",
+    image: recipeImages.zobo,
+    category: "drinks",
+    mealType: "Drinks",
+    region: "Nationwide",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "hibiscus", name: "Dried hibiscus leaves", quantity: "2 cups" },
+      { id: "pineapple", name: "Pineapple", quantity: "1 medium" },
+      { id: "ginger", name: "Fresh ginger", quantity: "1 medium piece" },
+      { id: "cloves", name: "Cloves", quantity: "1 tsp" },
+      { id: "water", name: "Water", quantity: "8 cups" },
+      { id: "sugar", name: "Sugar", quantity: "To taste" },
+    ],
+    Preparation: [
+      { id: "1", name: "Wash the dried hibiscus leaves thoroughly." },
+      { id: "2", name: "Peel and cut the pineapple and ginger." },
+      {
+        id: "3",
+        name: "Add hibiscus leaves, ginger, cloves and pineapple peel to a pot.",
+      },
+      { id: "4", name: "Add water and bring to a boil." },
+      { id: "5", name: "Simmer for about 30 minutes." },
+      { id: "6", name: "Allow to cool and strain into a clean container." },
+      { id: "7", name: "Add pineapple juice and sugar to taste." },
+      { id: "8", name: "Refrigerate and serve chilled." },
+    ],
+  },
+
+  {
+    id: "kunun-aya",
+    name: "Kunun Aya",
+    description:
+      "A creamy and naturally refreshing Northern Nigerian drink made from tiger nuts. It is blended with dates and coconut for a rich, mildly sweet flavour.",
+    prepTime: "20 mins",
+    servingSize: "4 servings",
+    image: recipeImages.kununAya,
+    category: "drinks",
+    mealType: "Drinks",
+    region: "North",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "tiger-nuts", name: "Tiger nuts", quantity: "2 cups" },
+      { id: "dates", name: "Pitted dates", quantity: "1 cup" },
+      { id: "coconut", name: "Fresh coconut", quantity: "½ medium" },
+      { id: "ginger", name: "Fresh ginger", quantity: "1 small piece" },
+      { id: "water", name: "Water", quantity: "4 cups" },
+    ],
+    Preparation: [
+      { id: "1", name: "Wash the tiger nuts thoroughly." },
+      {
+        id: "2",
+        name: "Soak the tiger nuts until soft, preferably overnight.",
+      },
+      { id: "3", name: "Remove the seeds from the dates." },
+      { id: "4", name: "Break the coconut into small pieces." },
+      {
+        id: "5",
+        name: "Blend tiger nuts, dates, coconut and ginger with water.",
+      },
+      { id: "6", name: "Strain using a fine sieve or muslin cloth." },
+      { id: "7", name: "Refrigerate and serve chilled." },
+    ],
+  },
+
+  // =========================
+  // SNACKS
+  // =========================
+  {
+    id: "puff-puff",
+    name: "Puff Puff",
+    description:
+      "A beloved Nigerian street snack made from lightly sweetened fermented dough and deep-fried until golden brown on the outside and soft on the inside.",
+    prepTime: "1 hr 30 mins",
+    servingSize: "6 servings",
+    image: recipeImages.puffPuff,
+    category: "snacks",
+    mealType: "Snacks",
+    region: "Nationwide",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free"],
+    ingredients: [
+      { id: "flour", name: "All-purpose flour", quantity: "3 cups" },
+      { id: "yeast", name: "Active dry yeast", quantity: "2 tsp" },
+      { id: "sugar", name: "Sugar", quantity: "½ cup" },
+      { id: "salt", name: "Salt", quantity: "½ tsp" },
+      { id: "nutmeg", name: "Ground nutmeg", quantity: "½ tsp" },
+      { id: "water", name: "Warm water", quantity: "1½ cups" },
+      { id: "oil", name: "Vegetable oil", quantity: "For frying" },
+    ],
+    Preparation: [
+      {
+        id: "1",
+        name: "Combine flour, yeast, sugar, salt and nutmeg in a bowl.",
+      },
+      {
+        id: "2",
+        name: "Gradually add warm water and mix into a thick batter.",
+      },
+      {
+        id: "3",
+        name: "Cover and leave in a warm place for about an hour until risen.",
+      },
+      { id: "4", name: "Heat vegetable oil in a deep pot." },
+      { id: "5", name: "Scoop small portions of batter into the hot oil." },
+      { id: "6", name: "Fry until golden brown, turning occasionally." },
+      { id: "7", name: "Remove and drain excess oil." },
+      { id: "8", name: "Serve warm." },
+    ],
+  },
+
+  {
+    id: "chin-chin",
+    name: "Chin Chin",
+    description:
+      "A crunchy Nigerian fried pastry snack made from flour, butter, milk and sugar. It is commonly prepared for celebrations and enjoyed as an everyday treat.",
+    prepTime: "45 mins",
+    servingSize: "8 servings",
+    image: recipeImages.chinChin,
+    category: "snacks",
+    mealType: "Snacks",
+    region: "Nationwide",
+    dietaryTags: ["Vegetarian", "Contains Eggs", "Contains Dairy"],
+    ingredients: [
+      { id: "flour", name: "All-purpose flour", quantity: "4 cups" },
+      { id: "sugar", name: "Sugar", quantity: "½ cup" },
+      { id: "butter", name: "Butter", quantity: "½ cup" },
+      { id: "milk", name: "Liquid milk", quantity: "½ cup" },
+      { id: "eggs", name: "Eggs", quantity: "2" },
+      { id: "nutmeg", name: "Ground nutmeg", quantity: "½ tsp" },
+      { id: "baking-powder", name: "Baking powder", quantity: "1 tsp" },
+      { id: "oil", name: "Vegetable oil", quantity: "For frying" },
+    ],
+    Preparation: [
+      { id: "1", name: "Combine flour, sugar, nutmeg and baking powder." },
+      { id: "2", name: "Rub butter into the flour mixture until crumbly." },
+      { id: "3", name: "Add eggs and milk and mix into a firm dough." },
+      { id: "4", name: "Roll out the dough on a lightly floured surface." },
+      { id: "5", name: "Cut into small cubes or desired shapes." },
+      { id: "6", name: "Heat oil over medium heat." },
+      { id: "7", name: "Fry the pieces in batches until golden brown." },
+      { id: "8", name: "Drain and allow to cool before serving." },
+    ],
+  },
+
+  // =========================
+  // STEWS & SAUCES
+  // =========================
+  {
+    id: "ayamase-stew",
+    name: "Ayamase (Ofada Stew)",
+    description:
+      "A rich and spicy Yoruba delicacy prepared with green peppers, assorted meats, locust beans and palm oil. Traditionally served with local Ofada rice.",
+    prepTime: "1 hr",
+    servingSize: "5 servings",
+    image: recipeImages.ayamase,
+    category: "stews & sauces",
+    mealType: "Lunch",
+    region: "South West",
+    dietaryTags: [
+      "Contains Meat",
+      "Contains Eggs",
+      "Dairy-Free",
+      "Gluten-Free",
+    ],
+    ingredients: [
+      { id: "green-pepper", name: "Green bell peppers", quantity: "6" },
+      {
+        id: "scotch-bonnet",
+        name: "Green scotch bonnet peppers",
+        quantity: "4",
+      },
+      { id: "onion", name: "Onions", quantity: "2" },
+      { id: "palm-oil", name: "Palm oil", quantity: "1 cup" },
+      { id: "assorted-meat", name: "Assorted meat", quantity: "500g" },
+      { id: "locust-beans", name: "Iru (locust beans)", quantity: "2 tbsp" },
+      { id: "eggs", name: "Boiled eggs", quantity: "4" },
+      { id: "seasoning", name: "Seasoning cubes", quantity: "2" },
+      { id: "salt", name: "Salt", quantity: "To taste" },
+    ],
+    Preparation: [
+      {
+        id: "1",
+        name: "Wash and blend the green peppers and onions coarsely.",
+      },
+      {
+        id: "2",
+        name: "Boil the assorted meat with seasoning and salt until tender.",
+      },
+      {
+        id: "3",
+        name: "Heat the palm oil until it bleaches, then allow it to cool slightly.",
+      },
+      { id: "4", name: "Add the blended pepper mixture and cook thoroughly." },
+      { id: "5", name: "Add locust beans and stir." },
+      { id: "6", name: "Add the cooked assorted meat and some meat stock." },
+      {
+        id: "7",
+        name: "Season to taste and simmer until the oil rises to the top.",
+      },
+      { id: "8", name: "Add boiled eggs and serve with Ofada rice." },
+    ],
+  },
+
+  {
+    id: "nigerian-tomato-stew",
+    name: "Nigerian Tomato Stew",
+    description:
+      "A staple Nigerian stew made with blended tomatoes, peppers and onions, slowly cooked in vegetable oil with traditional seasonings. It pairs beautifully with rice, yam and other staples.",
+    prepTime: "50 mins",
+    servingSize: "6 servings",
+    image: recipeImages.tomatoStew,
+    category: "stews & sauces",
+    mealType: "Dinner",
+    region: "Nationwide",
+    dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "tomatoes", name: "Fresh tomatoes", quantity: "8 medium" },
+      { id: "red-pepper", name: "Red bell peppers", quantity: "3" },
+      { id: "scotch-bonnet", name: "Scotch bonnet peppers", quantity: "2" },
+      { id: "onion", name: "Onions", quantity: "2" },
+      { id: "tomato-paste", name: "Tomato paste", quantity: "3 tbsp" },
+      { id: "vegetable-oil", name: "Vegetable oil", quantity: "½ cup" },
+      { id: "seasoning", name: "Seasoning cubes", quantity: "2" },
+      { id: "curry", name: "Curry powder", quantity: "1 tsp" },
+      { id: "thyme", name: "Dried thyme", quantity: "1 tsp" },
+      { id: "salt", name: "Salt", quantity: "To taste" },
+    ],
+    Preparation: [
+      { id: "1", name: "Wash and blend the tomatoes, peppers and onions." },
+      {
+        id: "2",
+        name: "Boil the blended mixture until some of the water evaporates.",
+      },
+      { id: "3", name: "Heat vegetable oil in a pot." },
+      { id: "4", name: "Add tomato paste and fry briefly." },
+      { id: "5", name: "Pour in the reduced pepper mixture." },
+      { id: "6", name: "Add curry, thyme, seasoning cubes and salt." },
+      {
+        id: "7",
+        name: "Cook on medium heat, stirring occasionally, until the stew thickens and the oil separates.",
+      },
+      {
+        id: "8",
+        name: "Serve with rice, yam or your preferred accompaniment.",
+      },
+    ],
+  },
+
+  // =========================
+  // GRILLS & ROAST
+  // =========================
+  {
+    id: "nigerian-suya",
+    name: "Nigerian Beef Suya",
+    description:
+      "A popular Northern Nigerian street food made with thin slices of beef coated in spicy yaji seasoning and grilled until smoky and tender. Often served with fresh onions and tomatoes.",
+    prepTime: "45 mins",
+    servingSize: "4 servings",
+    image: recipeImages.suya,
+    category: "grills & roast",
+    mealType: "Snacks",
+    region: "North",
+    dietaryTags: ["Contains Meat", "Contains Groundnuts", "Dairy-Free"],
+    ingredients: [
+      { id: "beef", name: "Beef", quantity: "500g" },
+      { id: "yaji", name: "Suya spice (Yaji)", quantity: "4 tbsp" },
+      { id: "groundnut-oil", name: "Groundnut oil", quantity: "2 tbsp" },
+      { id: "onion", name: "Onion", quantity: "1 large" },
+      { id: "tomatoes", name: "Fresh tomatoes", quantity: "2" },
+      { id: "salt", name: "Salt", quantity: "To taste" },
+    ],
+    Preparation: [
+      { id: "1", name: "Slice the beef into thin strips." },
+      { id: "2", name: "Mix the suya spice with groundnut oil." },
+      {
+        id: "3",
+        name: "Coat the beef slices thoroughly with the spice mixture.",
+      },
+      { id: "4", name: "Thread the beef onto skewers." },
+      { id: "5", name: "Allow to marinate for at least 30 minutes." },
+      {
+        id: "6",
+        name: "Grill over medium heat, turning occasionally until cooked through.",
+      },
+      { id: "7", name: "Sprinkle with additional yaji if desired." },
+      { id: "8", name: "Serve with sliced onions and tomatoes." },
+    ],
+  },
+
+  {
+    id: "nigerian-grilled-fish",
+    name: "Nigerian Grilled Fish",
+    description:
+      "A flavourful Nigerian grilled fish dish marinated in a spicy blend of peppers, garlic, ginger and traditional seasonings. Grilled until tender with a smoky, lightly charred finish.",
+    prepTime: "50 mins",
+    servingSize: "3 servings",
+    image: recipeImages.grilledFish,
+    category: "grills & roast",
+    mealType: "Dinner",
+    region: "South South",
+    dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
+    ingredients: [
+      { id: "tilapia", name: "Whole tilapia fish", quantity: "1 large" },
+      { id: "red-pepper", name: "Red bell pepper", quantity: "2" },
+      { id: "scotch-bonnet", name: "Scotch bonnet pepper", quantity: "2" },
+      { id: "onion", name: "Onion", quantity: "1" },
+      { id: "garlic", name: "Garlic cloves", quantity: "3" },
+      { id: "ginger", name: "Fresh ginger", quantity: "1 small piece" },
+      { id: "lemon", name: "Lemon juice", quantity: "2 tbsp" },
+      { id: "vegetable-oil", name: "Vegetable oil", quantity: "3 tbsp" },
+      { id: "seasoning", name: "Seasoning cubes", quantity: "2" },
+      { id: "salt", name: "Salt", quantity: "To taste" },
+    ],
+    Preparation: [
+      { id: "1", name: "Clean the fish and make diagonal cuts on both sides." },
+      { id: "2", name: "Blend the peppers, onion, garlic and ginger." },
+      {
+        id: "3",
+        name: "Mix the blended mixture with oil, lemon juice and seasonings.",
+      },
+      {
+        id: "4",
+        name: "Rub the marinade all over the fish, including inside the cuts.",
+      },
+      { id: "5", name: "Allow to marinate for at least 30 minutes." },
+      { id: "6", name: "Place the fish on a grill or in a preheated oven." },
+      {
+        id: "7",
+        name: "Grill, turning carefully, until the fish is cooked through and lightly charred.",
+      },
+      {
+        id: "8",
+        name: "Serve hot with sliced onions, vegetables or fried plantain.",
+      },
     ],
   },
 ];

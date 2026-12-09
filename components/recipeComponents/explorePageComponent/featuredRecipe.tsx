@@ -8,7 +8,7 @@ import {
 } from "react-native";
 
 import { Ionicons } from "@expo/vector-icons";
-import { recipes } from "../../constants/staticData";
+import { recipes } from "../../../constants/staticData";
 
 const FeaturedRecipe = () => {
   const { width } = useWindowDimensions();
