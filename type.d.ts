@@ -4,7 +4,7 @@ declare global {
   interface QuickLore {
     id: string;
     dishName: string;
-    region: string;
+    region: string | string[];
     ethnicGroup: string;
     title: string;
     description: string;

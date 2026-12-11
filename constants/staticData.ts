@@ -985,7 +985,7 @@ export const quickLore = [
     ethnicGroup: "Igbo",
     title: "A taste of Igbo tradition",
     description:
-      "Oha soup, also known as ora soup. It is especially associated with southeastern Nigerian home cooking and celebrations.",
+      "Oha soup, also known as ora soup, is a traditional Igbo delicacy popular in southeastern Nigeria.",
     facts: [
       "Oha leaves are traditionally hand-torn rather than sliced with a knife.",
       "Cocoyam is commonly used to give the soup its rich, thick consistency.",
@@ -1006,7 +1006,7 @@ export const quickLore = [
     ethnicGroup: "Yoruba",
     title: "The pride of local rice",
     description:
-      "Ofada rice is a locally grown, unpolished rice variety associated with southwestern Nigeria. It is commonly served with ayamase, a rich pepper sauce made with green peppers, palm oil and assorted meats.",
+      "Ofada rice is a locally grown, unpolished rice variety associated with southwestern Nigeria.",
     facts: [
       "Ofada rice is named after Ofada, a town in Ogun State.",
       "Its grains are often less polished than conventional imported rice.",
@@ -1027,7 +1027,7 @@ export const quickLore = [
     ethnicGroup: "Hausa",
     title: "A northern Nigerian staple",
     description:
-      "Tuwo Shinkafa is a soft, thick rice-based swallow popular in northern Nigeria. it is commonly enjoyed with soups such as miyan kuka and miyan taushe.",
+      "Tuwo Shinkafa is a soft rice-based swallow popular across northern Nigeria, usually served with traditional soups.",
     facts: [
       "The name comes from Hausa, with 'tuwo' referring to a soft food dough and 'shinkafa' meaning rice.",
       "It is traditionally eaten by hand alongside soup.",
@@ -1048,7 +1048,7 @@ export const quickLore = [
     ethnicGroup: "Urhobo and Itsekiri",
     title: "The richness of the Niger Delta",
     description:
-      "Banga soup is a traditional Niger Delta delicacy prepared from palm fruit extract, aromatic spices and fish or assorted meat. It is particularly associated with Urhobo and Itsekiri food traditions.",
+      "Banga soup is a rich Niger Delta delicacy made from palm fruit extract, spices and fish or meat.",
     facts: [
       "The soup is prepared using extract from palm fruits rather than ordinary palm oil.",
       "Traditional spice blends give it its distinctive aroma and flavour.",
@@ -1074,8 +1074,9 @@ export const quickLore = [
     ],
     ethnicGroup: "Pan-Nigerian",
     title: "The Rice That Brings Everyone Together",
+
     description:
-      "Jollof rice is one of West Africa's most celebrated dishes, in Nigeria, it holds a special place in the country's food culture.",
+      "Jollof rice is a beloved West African dish that holds a special place in Nigerian food culture.",
     facts: [
       "Jollof rice is enjoyed across several West African countries, including Nigeria, Ghana, Senegal, and The Gambia.",
       "Its name is commonly linked to the Wolof people and the historical Jolof Empire in the Senegambia region.",

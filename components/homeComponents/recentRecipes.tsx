@@ -14,7 +14,7 @@ interface ReciepeDetails {
   name: string;
   category: string;
   image: ImageSourcePropType;
-  region: string;
+  region: string | string[];
 }
 
 const Recents = ({ id, name, category, image, region }: ReciepeDetails) => {
@@ -34,14 +34,14 @@ const Recents = ({ id, name, category, image, region }: ReciepeDetails) => {
       />
 
       {/* Recipe details */}
-      <View className="py-3 px-2  flex-row  justify-between">
-        <View>
+      <View className="py-3 px-2 justify-between flex-row">
+        <View className="w-2/3">
           <Text className="font-heading-medium  text-text text-base flex-1">
             {name}
           </Text>
           <View>
-            <Text className="text-sm text-text font-body">
-              {category} . {region}
+            <Text className="text-sm  text-text font-body">
+              {category} . {region.length > 2 ? "Multiple Regions" : region[0]}
             </Text>
           </View>
         </View>
