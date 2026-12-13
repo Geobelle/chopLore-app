@@ -18,6 +18,7 @@ export const recipes = [
     category: "soups",
     region: ["South East", "South South", "South West"],
     mealType: "Breakfast",
+    saved: true,
     dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "egusi", name: "Ground egusi", quantity: "2 cups" },
@@ -83,6 +84,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: true,
     mealType: "Lunch",
     dietaryTags: ["Contains Meat", "Dairy-Free", "Gluten-Free"],
     ingredients: [
@@ -148,6 +150,7 @@ export const recipes = [
     mealType: "Dinner",
     category: "soups",
     region: "South East",
+    saved: false,
     dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "oha", name: "Fresh oha leaves", quantity: "2 cups" },
@@ -206,6 +209,7 @@ export const recipes = [
     image: recipeImages.efo,
     category: "soups",
     mealType: "Dinner",
+    saved: false,
     region: "South West",
     dietaryTags: ["Contains Meat", "Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
@@ -263,6 +267,7 @@ export const recipes = [
       "Dairy-Free",
       "Gluten-Free",
     ],
+    saved: false,
     ingredients: [
       { id: "ofada-rice", name: "Ofada rice", quantity: "3 cups" },
       { id: "green-pepper", name: "Green bell peppers", quantity: "5" },
@@ -315,6 +320,7 @@ export const recipes = [
     category: "bean dishes",
     mealType: "Breakfast",
     region: "South West",
+    saved: false,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
@@ -356,6 +362,7 @@ export const recipes = [
     category: "bean dishes",
     mealType: "Breakfast",
     region: "South West",
+    saved: true,
     dietaryTags: ["Seafood", "Contains Eggs", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "beans", name: "Black-eyed beans", quantity: "2 cups" },
@@ -408,6 +415,7 @@ export const recipes = [
     category: "soups",
     mealType: "Dinner",
     region: "South South",
+    saved: false,
     dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "palm-fruit", name: "Palm fruit extract", quantity: "1 litre" },
@@ -458,6 +466,7 @@ export const recipes = [
     category: "swallows",
     mealType: "Dinner",
     region: "North West",
+    saved: true,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "rice", name: "Short-grain rice", quantity: "2 cups" },
@@ -502,6 +511,7 @@ export const recipes = [
     category: "tuber dishes",
     mealType: "Lunch",
     region: "South West",
+    saved: false,
     dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "yam", name: "White yam", quantity: "1 medium tuber" },
@@ -552,6 +562,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: true,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "garri", name: "White garri", quantity: "2 cups" },
@@ -580,6 +591,7 @@ export const recipes = [
     category: "swallows",
     mealType: "Lunch",
     region: "South West",
+    saved: false,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "yam-flour", name: "Yam flour (Elubo)", quantity: "2 cups" },
@@ -623,6 +635,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: false,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "hibiscus", name: "Dried hibiscus leaves", quantity: "2 cups" },
@@ -657,6 +670,7 @@ export const recipes = [
     image: recipeImages.kununAya,
     category: "drinks",
     mealType: "Drinks",
+    saved: false,
     region: ["North Central", "North East", "North West"],
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
@@ -704,6 +718,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: false,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free"],
     ingredients: [
       { id: "flour", name: "All-purpose flour", quantity: "3 cups" },
@@ -753,6 +768,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: false,
     dietaryTags: ["Vegetarian", "Contains Eggs", "Contains Dairy"],
     ingredients: [
       { id: "flour", name: "All-purpose flour", quantity: "4 cups" },
@@ -796,6 +812,7 @@ export const recipes = [
       "Dairy-Free",
       "Gluten-Free",
     ],
+    saved: false,
     ingredients: [
       { id: "green-pepper", name: "Green bell peppers", quantity: "6" },
       {
@@ -853,6 +870,7 @@ export const recipes = [
       "South South",
       "South West",
     ],
+    saved: false,
     dietaryTags: ["Vegetarian", "Vegan", "Dairy-Free", "Gluten-Free"],
     ingredients: [
       { id: "tomatoes", name: "Fresh tomatoes", quantity: "8 medium" },
@@ -902,6 +920,7 @@ export const recipes = [
     mealType: "Snacks",
     region: ["North Central", "North East", "North West"],
     dietaryTags: ["Contains Meat", "Contains Groundnuts", "Dairy-Free"],
+    saved: true,
     ingredients: [
       { id: "beef", name: "Beef", quantity: "500g" },
       { id: "yaji", name: "Suya spice (Yaji)", quantity: "4 tbsp" },
@@ -940,6 +959,7 @@ export const recipes = [
     mealType: "Dinner",
     region: "South South",
     dietaryTags: ["Seafood", "Dairy-Free", "Gluten-Free"],
+    saved: false,
     ingredients: [
       { id: "tilapia", name: "Whole tilapia fish", quantity: "1 large" },
       { id: "red-pepper", name: "Red bell pepper", quantity: "2" },

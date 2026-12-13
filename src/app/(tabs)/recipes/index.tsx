@@ -10,7 +10,7 @@ export default function Recipes() {
   const [specificCategory, setSpecificCategory] = useState("explore");
 
   return (
-    <SafeAreaView className="flex-1 p-5 bg-white">
+    <SafeAreaView className="flex-1 p-5 bg-background">
       <ScrollView showsVerticalScrollIndicator={false}>
         <Text className="text-4xl font-heading-bold text-primary">Recipes</Text>
         {specificCategory === "explore" && (
