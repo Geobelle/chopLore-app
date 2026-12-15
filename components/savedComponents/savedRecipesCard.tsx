@@ -7,6 +7,7 @@ import {
 } from "react-native";
 import { recipes } from "../../constants/staticData";
 import LikeAnimation from "../animatedComponents/likeAnimation";
+import SavedAnimation from "../animatedComponents/savedAnimation";
 
 const SavedRecipesCard = () => {
   const { width } = useWindowDimensions();
@@ -47,6 +48,7 @@ const SavedRecipesCard = () => {
               </View>
 
               <LikeAnimation />
+              <SavedAnimation />
             </View>
           </Pressable>
         ))}

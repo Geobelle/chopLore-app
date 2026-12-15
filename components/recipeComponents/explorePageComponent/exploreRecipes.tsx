@@ -2,7 +2,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useState } from "react";
 import { FlatList, Text, View } from "react-native";
 import { recipes } from "../../../constants/staticData";
-import Recents from "../../homeComponents/recentRecipes";
+import ReciepeCard from "../../homeComponents/recipeCard";
 import RecipesBydietary from "../recipesByCategoryPageComponent/recipesBydietary";
 import FeaturedRecipe from "./featuredRecipe";
 import QuickCartegories from "./quickCategories";
@@ -39,7 +39,7 @@ const ExploreRecipes = () => {
 
       <FlatList
         data={randomRecents}
-        renderItem={({ item }) => <Recents {...item} />}
+        renderItem={({ item }) => <ReciepeCard {...item} />}
         keyExtractor={(item) => item.id}
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -59,7 +59,7 @@ const ExploreRecipes = () => {
 
       <FlatList
         data={popularRecipe}
-        renderItem={({ item }) => <Recents {...item} />}
+        renderItem={({ item }) => <ReciepeCard {...item} />}
         keyExtractor={(item) => item.id}
         horizontal
         showsHorizontalScrollIndicator={false}

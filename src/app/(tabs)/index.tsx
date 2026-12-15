@@ -4,7 +4,6 @@ import { useState } from "react";
 import { FlatList, Image, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import FeaturedStory from "../../../components/homeComponents/featuredStory";
-import Recents from "../../../components/homeComponents/recentRecipes";
 import RecentStories from "../../../components/homeComponents/recentstories";
 import ReciepeCard from "../../../components/homeComponents/recipeCard";
 import { quickLore, recipes } from "../../../constants/staticData";
@@ -103,7 +102,7 @@ const Home = () => {
             {/* Recent Recipes List */}
             <FlatList
               data={randomRecents}
-              renderItem={({ item }) => <Recents {...item} />}
+              renderItem={({ item }) => <ReciepeCard {...item} />}
               keyExtractor={(item) => item.id}
               horizontal
               showsHorizontalScrollIndicator={false}

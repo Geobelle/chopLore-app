@@ -21,9 +21,14 @@ const Stories = () => {
         contentContainerStyle={{ padding: 20, paddingBottom: 50 }}
         ListHeaderComponent={
           <View>
-            <Text className="text-4xl font-heading-bold text-primary">
-              Food Stories
-            </Text>
+            <View className="flex-row justify-between items-center">
+              <Text className="text-4xl font-heading-bold text-primary">
+                Food Stories
+              </Text>
+              <View className="border-2 border-card rounded-2xl p-3  items-center justify-center">
+                <Ionicons name="search" size={28} color="#873F30" />
+              </View>
+            </View>
 
             <Text className="font-body-medium w-2/3 text-text">
               Discover the people and cultural stories behind Nigerian food.

@@ -8,6 +8,7 @@ import {
 import LikeAnimation from "../animatedComponents/likeAnimation";
 
 import { ImageSourcePropType } from "react-native";
+import SavedAnimation from "../animatedComponents/savedAnimation";
 
 interface ReciepeDetails {
   id: string;
@@ -47,6 +48,7 @@ const ReciepeCard = ({ id, name, category, image, region }: ReciepeDetails) => {
           </View>
         </View>
         <LikeAnimation />
+        <SavedAnimation />
       </View>
     </Pressable>
   );
