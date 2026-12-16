@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { Image, Pressable, Text, View } from "react-native";
 import recipeImages from "../../../constants/recipeImages";
 import { recipes } from "../../../constants/staticData";
@@ -36,6 +37,12 @@ const RecipesByDishType = () => {
           return (
             <Pressable
               key={item.id}
+              onPress={() =>
+                router.push({
+                  pathname: "/(tabs)/recipes/categories/[id]",
+                  params: { id: item.id, name: item.name },
+                })
+              }
               className="bg-card rounded-3xl mt-4 w-[31%] border border-border overflow-hidden"
             >
               <Image

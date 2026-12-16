@@ -1,6 +1,7 @@
 import recipeImages from "./recipeImages";
 
 import profile from "@/assets/images/profile.jpg";
+import regions from "./regions";
 
 export default {
   profile,
@@ -1124,12 +1125,47 @@ export const recipeCategories = [
   "drinks",
 ];
 
-export const nigerianRegions = [
-  "North Central",
-  "North East",
-  "North West",
-  "South East",
-  "South South",
-  "South West",
-  "Multiple Regions",
+export const regionsDetials = [
+  {
+    name: "South South",
+    id: "southSouth",
+    image: regions.southSouth,
+    description:
+      "Known for its rich seafood dishes, fresh palm oil soups, and coastal flavours. Popular meals include Banga Soup, Afang Soup, and Fisherman Soup.",
+  },
+  {
+    name: "South East",
+    id: "southEast",
+    image: regions.southEast,
+    description:
+      "Celebrated for hearty soups, traditional swallows, and rich local flavours. Popular dishes include Oha Soup, Nsala Soup, Abacha, and Ugba.",
+  },
+  {
+    name: "South West",
+    id: "southWest",
+    image: regions.southWest,
+    description:
+      "Famous for bold flavours, pepper-rich stews, and delicious rice dishes. Popular meals include Amala and Ewedu, Efo Riro, Ofada Rice, and Asun.",
+  },
+  {
+    name: "North East",
+    id: "northEast",
+    image: regions.northEast,
+    description:
+      "Known for its traditional grains, millet-based meals, and flavourful soups. Popular dishes include Miyan Kuka, Tuwo Shinkafa, and Kilishi.",
+  },
+  {
+    name: "North West",
+    id: "northWest",
+    image: regions.northWest,
+    description:
+      "Recognised for its rich Hausa-Fulani food traditions, aromatic rice dishes, and hearty soups. Popular meals include Tuwo Shinkafa, Miyan Taushe, and Dambu Nama.",
+  },
+  {
+    name: "North Central",
+    id: "northCentral",
+    image: regions.northCentral,
+    description:
+      "A blend of diverse food traditions featuring yam, grains, vegetables, and local soups. Popular dishes include Pounded Yam, Acha Porridge, and various traditional vegetable soups.",
+  },
 ];

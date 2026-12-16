@@ -1,11 +1,12 @@
+import { router } from "expo-router";
 import { Image, Pressable, Text, View } from "react-native";
 import icons from "../../../constants/icons";
 
 const category = [
   { name: "Soups", id: "soups", image: icons.soup },
-  { name: "Rice Dishes", id: "riceDishes", image: icons.rice },
+  { name: "Rice Dishes", id: "rice dishes", image: icons.rice },
   { name: "Swallows", id: "swallows", image: icons.swallow },
-  { name: "Stews", id: "stew", image: icons.stews },
+  { name: "Stews", id: "stews & sauces", image: icons.stews },
 ];
 
 const QuickCartegories = () => {
@@ -18,6 +19,12 @@ const QuickCartegories = () => {
         {category.map((item) => (
           <Pressable
             key={item.id}
+            onPress={() =>
+              router.push({
+                pathname: "/(tabs)/recipes/categories/[id]",
+                params: { id: item.id, name: item.name },
+              })
+            }
             className="w-[23%] items-center gap-2 rounded-xl bg-card px-2 py-3"
           >
             <Image

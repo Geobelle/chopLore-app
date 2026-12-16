@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import { Image, Pressable, Text, View } from "react-native";
 import regions from "../../../constants/regions";
 
@@ -19,6 +20,12 @@ const RegionalCategory = () => {
           return (
             <Pressable
               key={item.id}
+              onPress={() =>
+                router.push({
+                  pathname: "/(tabs)/recipes/regions/[id]",
+                  params: { id: item.id, name: item.name, image: item.id },
+                })
+              }
               className=" rounded-3xl w-[48%] h-60  overflow-hidden relative"
             >
               <Image
