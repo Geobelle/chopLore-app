@@ -7,6 +7,7 @@ import {
 } from "react-native";
 import LikeAnimation from "../animatedComponents/likeAnimation";
 
+import { router } from "expo-router";
 import { ImageSourcePropType } from "react-native";
 import SavedAnimation from "../animatedComponents/savedAnimation";
 
@@ -25,6 +26,12 @@ const ReciepeCard = ({ id, name, category, image, region }: ReciepeDetails) => {
   return (
     <Pressable
       key={id}
+      onPress={() =>
+        router.push({
+          pathname: "/(tabs)/recipes/recipe/[id]",
+          params: { id: id },
+        })
+      }
       style={{ width: cardWidth }}
       className="bg-white rounded-3xl border border-border overflow-hidden"
     >
