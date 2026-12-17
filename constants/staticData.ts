@@ -1130,42 +1130,56 @@ export const regionsDetials = [
     name: "South South",
     id: "southSouth",
     image: regions.southSouth,
+    states: ["Akwa Ibom", "Bayelsa", "Cross River", "Delta", "Edo", "Rivers"],
     description:
-      "Known for its rich seafood dishes, fresh palm oil soups, and coastal flavours. Popular meals include Banga Soup, Afang Soup, and Fisherman Soup.",
+      "Known for its rich seafood dishes, fresh palm oil soups, and coastal flavours.",
   },
   {
     name: "South East",
     id: "southEast",
     image: regions.southEast,
+    states: ["Abia", "Anambra", "Ebonyi", "Enugu", "Imo"],
     description:
-      "Celebrated for hearty soups, traditional swallows, and rich local flavours. Popular dishes include Oha Soup, Nsala Soup, Abacha, and Ugba.",
+      "Celebrated for hearty soups, traditional swallows, and rich local flavours.",
   },
   {
     name: "South West",
     id: "southWest",
     image: regions.southWest,
+    states: ["Ekiti", "Lagos", "Ogun", "Ondo", "Osun", "Oyo"],
     description:
-      "Famous for bold flavours, pepper-rich stews, and delicious rice dishes. Popular meals include Amala and Ewedu, Efo Riro, Ofada Rice, and Asun.",
+      "Famous for bold flavours, pepper-rich stews, and delicious rice dishes.",
   },
   {
     name: "North East",
     id: "northEast",
     image: regions.northEast,
+    states: ["Adamawa", "Bauchi", "Borno", "Gombe", "Taraba", "Yobe"],
     description:
-      "Known for its traditional grains, millet-based meals, and flavourful soups. Popular dishes include Miyan Kuka, Tuwo Shinkafa, and Kilishi.",
+      "Known for its traditional grains, millet-based meals, and flavourful soups.",
   },
   {
     name: "North West",
     id: "northWest",
     image: regions.northWest,
+    states: [
+      "Jigawa",
+      "Kaduna",
+      "Kano",
+      "Katsina",
+      "Kebbi",
+      "Sokoto",
+      "Zamfara",
+    ],
     description:
-      "Recognised for its rich Hausa-Fulani food traditions, aromatic rice dishes, and hearty soups. Popular meals include Tuwo Shinkafa, Miyan Taushe, and Dambu Nama.",
+      "Recognised for its rich Hausa-Fulani food traditions, aromatic rice dishes, and hearty soups. ",
   },
   {
     name: "North Central",
     id: "northCentral",
     image: regions.northCentral,
+    states: ["Benue", "Kogi", "Kwara", "Nasarawa", "Niger", "Plateau", " FCT"],
     description:
-      "A blend of diverse food traditions featuring yam, grains, vegetables, and local soups. Popular dishes include Pounded Yam, Acha Porridge, and various traditional vegetable soups.",
+      "A blend of diverse food traditions featuring yam, grains, vegetables, and local soups. ",
   },
 ];
