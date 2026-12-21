@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import {
   Image,
   ImageSourcePropType,
@@ -36,6 +37,12 @@ const StoriesCard = ({
   return (
     <Pressable
       key={id}
+      onPress={() =>
+        router.push({
+          pathname: "/(tabs)/stories/story/[id]",
+          params: { id },
+        })
+      }
       className="bg-card flex-row rounded-3xl border border-border mt-5 overflow-hidden"
     >
       {/* Recipe image */}

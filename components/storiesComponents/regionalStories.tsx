@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { Image, Pressable, ScrollView, Text, View } from "react-native";
 import regions from "../../constants/regions";
 
@@ -22,6 +23,12 @@ const RegionalStoriesCategory = () => {
           <Pressable
             key={item.id}
             className="rounded-3xl w-32 h-36 overflow-hidden relative"
+            onPress={() =>
+              router.push({
+                pathname: "/(tabs)/stories/regions/[id]",
+                params: { id: item.id, name: item.name, image: item.id },
+              })
+            }
           >
             <Image
               source={item.image}

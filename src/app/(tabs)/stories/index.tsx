@@ -2,11 +2,11 @@ import { Ionicons } from "@expo/vector-icons";
 import { useState } from "react";
 import { FlatList, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import FeaturedStory from "../../../components/homeComponents/featuredStory";
-import RegionalStoriesCategory from "../../../components/storiesComponents/regionalStories";
-import StoriesCard from "../../../components/storiesComponents/storiesCard";
-import StoriesCategory from "../../../components/storiesComponents/storiesTypeCategories";
-import { quickLore } from "../../../constants/staticData";
+import FeaturedStory from "../../../../components/homeComponents/featuredStory";
+import RegionalStoriesCategory from "../../../../components/storiesComponents/regionalStories";
+import StoriesCard from "../../../../components/storiesComponents/storiesCard";
+import StoriesCategory from "../../../../components/storiesComponents/storiesTypeCategories";
+import { quickLore } from "../../../../constants/staticData";
 
 const Stories = () => {
   const [specificCategory, setSpecificCategory] = useState("all");
