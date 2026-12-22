@@ -3,6 +3,7 @@ import { router, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import {
   Image,
+  Keyboard,
   Pressable,
   ScrollView,
   Text,
@@ -12,12 +13,92 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { contributor, quickLore } from "../../../../../constants/staticData";
 
-// Temporary hard-coded contributor
+// Static comments for demonstration
+const initialComments = [
+  {
+    id: "1",
+    name: "Chioma",
+    date: "2 hours ago",
+    comment:
+      "I grew up eating this! It brings back so many childhood memories.",
+    likes: 24,
+  },
+  {
+    id: "2",
+    name: "Tunde",
+    date: "5 hours ago",
+    comment: "I never knew there was so much history behind this dish.",
+    likes: 18,
+  },
+  {
+    id: "3",
+    name: "Amara",
+    date: "Yesterday",
+    comment: "My grandmother used to tell us stories about this dish.",
+    likes: 12,
+  },
+  {
+    id: "4",
+    name: "David",
+    date: "Yesterday",
+    comment: "This is why preserving our food culture is so important.",
+    likes: 9,
+  },
+  {
+    id: "5",
+    name: "Ada",
+    date: "2 days ago",
+    comment: "I love learning about the origins of Nigerian food.",
+    likes: 15,
+  },
+  {
+    id: "6",
+    name: "Emeka",
+    date: "2 days ago",
+    comment: "Food really connects generations together.",
+    likes: 7,
+  },
+  {
+    id: "7",
+    name: "Sarah",
+    date: "3 days ago",
+    comment: "This was such an interesting read!",
+    likes: 11,
+  },
+  {
+    id: "8",
+    name: "Kelechi",
+    date: "3 days ago",
+    comment: "I would love to read more stories like this.",
+    likes: 6,
+  },
+  {
+    id: "9",
+    name: "Bola",
+    date: "4 days ago",
+    comment: "Our traditional dishes carry so much meaning.",
+    likes: 13,
+  },
+  {
+    id: "10",
+    name: "Nneka",
+    date: "5 days ago",
+    comment: "Thank you for sharing this beautiful story.",
+    likes: 8,
+  },
+];
 
 const StoryDetails = () => {
   const { id } = useLocalSearchParams<{ id: string }>();
 
   const [isSaved, setIsSaved] = useState(false);
+  const [isLiked, setIsLiked] = useState(false);
+  const [likeCount, setLikeCount] = useState(1280);
+
+  // Comments state
+  const [comments, setComments] = useState(initialComments);
+  const [showAllComments, setShowAllComments] = useState(false);
+  const [commentText, setCommentText] = useState("");
 
   const selectedStory = quickLore.find((item) => item.id === id);
 
@@ -38,6 +119,33 @@ const StoryDetails = () => {
       ? "Multiple Regions"
       : selectedStory.region.join(", ")
     : selectedStory.region;
+
+  // Toggle story like
+  const handleLike = () => {
+    setIsLiked((previous) => !previous);
+    setLikeCount((previous) => previous + (isLiked ? -1 : 1));
+  };
+
+  // Add a comment
+  const handleAddComment = () => {
+    const trimmedComment = commentText.trim();
+
+    if (!trimmedComment) return;
+
+    const newComment = {
+      id: Date.now().toString(),
+      name: "You",
+      date: "Just now",
+      comment: trimmedComment,
+      likes: 0,
+    };
+
+    setComments((previous) => [newComment, ...previous].slice(0, 10));
+    setCommentText("");
+    Keyboard.dismiss();
+  };
+
+  const visibleComments = showAllComments ? comments : comments.slice(0, 2);
 
   return (
     <SafeAreaView className="flex-1 p-5 bg-background">
@@ -66,6 +174,24 @@ const StoryDetails = () => {
               </Pressable>
 
               <View className="flex-row gap-3">
+                {/* Like */}
+                <Pressable
+                  onPress={handleLike}
+                  className="bg-background h-10 px-3 rounded-full flex-row items-center justify-center gap-1"
+                >
+                  <Ionicons
+                    name={isLiked ? "heart" : "heart-outline"}
+                    size={21}
+                    color={isLiked ? "#E34D59" : "#873F30"}
+                  />
+
+                  <Text className="text-primary font-body-semibold text-xs">
+                    {likeCount >= 1000
+                      ? `${(likeCount / 1000).toFixed(1)}K`
+                      : likeCount}
+                  </Text>
+                </Pressable>
+
                 {/* Bookmark */}
                 <Pressable
                   onPress={() => setIsSaved(!isSaved)}
@@ -160,7 +286,7 @@ const StoryDetails = () => {
         </Pressable>
 
         {/* Main Story */}
-        <View className="">
+        <View>
           <Text className="text-2xl font-heading-bold text-primary">
             The Beginning
           </Text>
@@ -225,37 +351,114 @@ const StoryDetails = () => {
           )}
         </View>
 
-        <View className="flex-row items-center justify-between">
-          <Text className="text-2xl font-heading-bold text-primary">
-            Comments (128)
-          </Text>
-
-          <Pressable className="flex-row items-center gap-1">
-            <Text className="text-sm font-body-medium text-secondary">
-              See all
+        {/* Comments Section */}
+        <View className="mb-4">
+          <View className="flex-row items-center justify-between">
+            <Text className="text-2xl font-heading-bold text-primary">
+              Comments ({comments.length})
             </Text>
-            <Ionicons name="chevron-forward" size={16} color="#C77B50" />
-          </Pressable>
-        </View>
 
-        {/* Add comment */}
-        <View className="flex-row items-center gap-2 mt-4 mb-10">
-          {/* Profile icon */}
-          <Ionicons name="person-circle" size={42} color="#873F30" />
+            {comments.length > 2 && (
+              <Pressable
+                onPress={() => setShowAllComments(!showAllComments)}
+                className="flex-row items-center gap-1"
+              >
+                <Text className="text-sm font-body-medium text-secondary">
+                  {showAllComments ? "Show Less" : "See All"}
+                </Text>
 
-          {/* Comment input */}
+                <Ionicons
+                  name={showAllComments ? "chevron-up" : "chevron-forward"}
+                  size={16}
+                  color="#C77B50"
+                />
+              </Pressable>
+            )}
+          </View>
 
-          <TextInput
-            placeholder="Add comment..."
-            placeholderTextColor="#806F64"
-            className="flex-1 py-4 text-text, px-4 rounded-full border border-border bg-card font-body"
-          />
+          {/* Comment List */}
+          <View className="mt-5 gap-5">
+            {visibleComments.map((comment) => (
+              <View key={comment.id} className="flex-row items-start gap-3">
+                {/* Profile Icon */}
+                <Ionicons name="person-circle" size={42} color="#C77B50" />
 
-          {/* Send button */}
+                <View className="flex-1">
+                  {/* Name and Date */}
+                  <View className="flex-row items-center justify-between">
+                    <Text className="font-body-semibold text-text">
+                      {comment.name}
+                    </Text>
 
-          <Pressable className="ml-2">
-            <Ionicons name="send" size={24} color="#873F30" />
-          </Pressable>
+                    <Text className="text-xs font-body text-muted">
+                      {comment.date}
+                    </Text>
+                  </View>
+
+                  {/* Comment */}
+                  <Text className="font-body text-text leading-5 mt-1">
+                    {comment.comment}
+                  </Text>
+
+                  {/* Comment Actions */}
+                  <View className="flex-row items-center gap-5 mt-2">
+                    <View className="flex-row items-center gap-1">
+                      <Ionicons
+                        name="heart-outline"
+                        size={16}
+                        color="#806F64"
+                      />
+
+                      <Text className="text-xs font-body text-muted">
+                        {comment.likes}
+                      </Text>
+                    </View>
+
+                    <Pressable
+                      onPress={() => setCommentText(`@${comment.name} `)}
+                    >
+                      <Text className="text-xs font-body-semibold text-secondary">
+                        Reply
+                      </Text>
+                    </Pressable>
+                  </View>
+                </View>
+
+                <Ionicons
+                  name="ellipsis-horizontal"
+                  size={20}
+                  color="#806F64"
+                />
+              </View>
+            ))}
+          </View>
+
+          {/* Add Comment */}
+          <View className="flex-row items-center gap-2 mt-6 mb-10">
+            <Ionicons name="person-circle" size={42} color="#873F30" />
+
+            <TextInput
+              value={commentText}
+              onChangeText={setCommentText}
+              placeholder="Add comment..."
+              placeholderTextColor="#806F64"
+              className="flex-1 py-4 px-4 rounded-full border border-border bg-card font-body text-text"
+              returnKeyType="send"
+              onSubmitEditing={handleAddComment}
+            />
+
+            <Pressable
+              onPress={handleAddComment}
+              disabled={!commentText.trim()}
+              className="ml-1"
+            >
+              <Ionicons
+                name="send"
+                size={24}
+                color={commentText.trim() ? "#873F30" : "#C5B8AE"}
+              />
+            </Pressable>
+          </View>
         </View>
       </ScrollView>
     </SafeAreaView>
