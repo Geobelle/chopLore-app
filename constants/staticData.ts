@@ -1197,3 +1197,78 @@ export const contributor = {
   quote:
     "Good food connects us — to our families, our regions, and our shared history.",
 };
+
+export const initialComments = [
+  {
+    id: "1",
+    name: "Adaeze",
+    date: "2 days ago",
+    comment:
+      "This recipe is amazing! I added a bit more pepper and it turned out so well.",
+    likes: 24,
+  },
+  {
+    id: "2",
+    name: "Tunde",
+    date: "3 days ago",
+    comment: "Simple and delicious. Perfect for family meals!",
+    likes: 18,
+  },
+  {
+    id: "3",
+    name: "Ifeyinwa",
+    date: "4 days ago",
+    comment:
+      "Tried this last weekend and everyone loved it. Thanks for sharing!",
+    likes: 12,
+  },
+  {
+    id: "4",
+    name: "Chinedu",
+    date: "5 days ago",
+    comment: "A classic! Never gets old.",
+    likes: 9,
+  },
+  {
+    id: "5",
+    name: "Ngozi",
+    date: "6 days ago",
+    comment: "Can this be made with brown rice too?",
+    likes: 7,
+  },
+  {
+    id: "6",
+    name: "Chika",
+    date: "1 week ago",
+    comment: "My family enjoyed this so much. Definitely making it again.",
+    likes: 15,
+  },
+  {
+    id: "7",
+    name: "Emeka",
+    date: "1 week ago",
+    comment: "The instructions were very easy to follow.",
+    likes: 6,
+  },
+  {
+    id: "8",
+    name: "Amara",
+    date: "2 weeks ago",
+    comment: "I love how detailed this recipe is!",
+    likes: 11,
+  },
+  {
+    id: "9",
+    name: "David",
+    date: "2 weeks ago",
+    comment: "Added some smoked fish and it was fantastic.",
+    likes: 8,
+  },
+  {
+    id: "10",
+    name: "Bisi",
+    date: "3 weeks ago",
+    comment: "This has become one of my favourite recipes.",
+    likes: 14,
+  },
+];
