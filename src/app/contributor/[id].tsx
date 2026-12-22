@@ -18,7 +18,6 @@ type Props = {
 
 const ContributorDetails = () => {
   const { id } = useLocalSearchParams<{ id: string }>();
-  console.log("CONTRIBUTOR SCREEN LOADED");
 
   const [activeTab, setActiveTab] = useState<TabType>("Recipes");
 

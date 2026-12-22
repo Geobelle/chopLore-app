@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import {
   Image,
   Pressable,
@@ -22,6 +23,12 @@ const RecentStories = ({
 
   return (
     <Pressable
+      onPress={() =>
+        router.push({
+          pathname: "/(tabs)/stories/story/[id]",
+          params: { id: id },
+        })
+      }
       style={{ width: cardWidth }}
       className="bg-white rounded-3xl border border-border overflow-hidden"
     >

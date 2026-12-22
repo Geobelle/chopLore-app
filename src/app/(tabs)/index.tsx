@@ -1,7 +1,8 @@
 import profile from "@/assets/images/profile.jpg";
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import { useState } from "react";
-import { FlatList, Image, Text, View } from "react-native";
+import { FlatList, Image, Pressable, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import FeaturedStory from "../../../components/homeComponents/featuredStory";
 import RecentStories from "../../../components/homeComponents/recentstories";
@@ -62,13 +63,18 @@ const Home = () => {
             </View>
 
             {/* Search */}
-            <View className="flex-row items-center h-14 px-4 border border-card rounded-2xl bg-surface mt-4 gap-3">
+            <Pressable
+              onPress={() => {
+                router.push("/search");
+              }}
+              className="flex-row items-center h-14 px-4 border border-card rounded-2xl bg-surface mt-4 gap-3"
+            >
               <Ionicons name="search" size={24} color="#873F30" />
 
               <Text className="text-sm font-body text-[#B7B7B7]">
                 Search ChopLore
               </Text>
-            </View>
+            </Pressable>
 
             {/* Featured Story */}
             <FeaturedStory />

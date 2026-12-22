@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import { useState } from "react";
-import { FlatList, Text, View } from "react-native";
+import { FlatList, Pressable, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import FeaturedStory from "../../../../components/homeComponents/featuredStory";
 import RegionalStoriesCategory from "../../../../components/storiesComponents/regionalStories";
@@ -25,9 +26,14 @@ const Stories = () => {
               <Text className="text-4xl font-heading-bold text-primary">
                 Food Stories
               </Text>
-              <View className="border-2 border-card rounded-2xl p-3  items-center justify-center">
+              <Pressable
+                onPress={() => {
+                  router.push("/stories/search");
+                }}
+                className="border-2 border-card rounded-2xl p-3  items-center justify-center"
+              >
                 <Ionicons name="search" size={28} color="#873F30" />
-              </View>
+              </Pressable>
             </View>
 
             <Text className="font-body-medium w-2/3 text-text">

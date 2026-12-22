@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { useState } from "react";
 import {
   Image,
@@ -18,7 +19,15 @@ const FeaturedRecipe = () => {
   );
 
   return (
-    <Pressable className="h-60 w-fit mt-5 rounded-3xl overflow-hidden relative">
+    <Pressable
+      onPress={() =>
+        router.push({
+          pathname: "/(tabs)/recipes/recipe/[id]",
+          params: { id: featuredRecipe.id },
+        })
+      }
+      className="h-60 w-fit mt-5 rounded-3xl overflow-hidden relative"
+    >
       {/* Recipe image */}
       <Image
         source={featuredRecipe?.image}

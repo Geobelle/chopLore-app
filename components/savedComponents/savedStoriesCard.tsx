@@ -1,23 +1,8 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import { Image, Pressable, Text, View } from "react-native";
 import { quickLore } from "../../constants/staticData";
 import SavedAnimation from "../animatedComponents/savedAnimation";
-
-// type StoryDetails = {
-//   id: string;
-//   dishName: string;
-//   region: string | string[];
-//   ethnicGroup: string;
-//   title: string;
-//   description: string;
-//   facts: string[];
-//   culturalSignificance: string;
-//   didYouKnow: string;
-//   image?: ImageSourcePropType;
-//   image1?: ImageSourcePropType;
-//   image2?: ImageSourcePropType;
-//   time: string;
-// };
 
 const SavedStoriesCard = () => {
   return (
@@ -25,6 +10,12 @@ const SavedStoriesCard = () => {
       {quickLore.map((item) => (
         <Pressable
           key={item.id}
+          onPress={() =>
+            router.push({
+              pathname: "/(tabs)/stories/story/[id]",
+              params: { id: item.id },
+            })
+          }
           className="bg-card flex-row rounded-3xl border border-border mt-5 overflow-hidden"
         >
           {/* Recipe image */}

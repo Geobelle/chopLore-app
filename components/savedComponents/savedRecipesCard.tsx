@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import {
   Image,
   Pressable,
@@ -20,6 +21,12 @@ const SavedRecipesCard = () => {
         .map((item) => (
           <Pressable
             key={item.id}
+            onPress={() =>
+              router.push({
+                pathname: "/(tabs)/recipes/recipe/[id]",
+                params: { id: item.id },
+              })
+            }
             style={{ width: cardWidth }}
             className="bg-white rounded-3xl border border-border overflow-hidden"
           >

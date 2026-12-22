@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import { useState } from "react";
-import { Image, Text, View } from "react-native";
+import { Image, Pressable, Text, View } from "react-native";
 import { quickLore } from "../../constants/staticData";
 
 const FeaturedStory = () => {
@@ -9,7 +10,15 @@ const FeaturedStory = () => {
   );
 
   return (
-    <View className="h-60 w-full mt-5 rounded-3xl overflow-hidden relative">
+    <Pressable
+      onPress={() =>
+        router.push({
+          pathname: "/(tabs)/stories/story/[id]",
+          params: { id: featuredStory.id },
+        })
+      }
+      className="h-60 w-full mt-5 rounded-3xl overflow-hidden relative"
+    >
       <Image
         source={
           featuredStory?.image1 ?? featuredStory?.image ?? featuredStory?.image2
@@ -37,7 +46,7 @@ const FeaturedStory = () => {
           <Ionicons name="arrow-forward-circle" size={40} color="#FDFCFB" />
         </View>
       </View>
-    </View>
+    </Pressable>
   );
 };
 
