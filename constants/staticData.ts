@@ -1183,3 +1183,17 @@ export const regionsDetials = [
       "A blend of diverse food traditions featuring yam, grains, vegetables, and local soups. ",
   },
 ];
+
+export const contributor = {
+  id: "2",
+  name: "Amaka Ibala",
+  role: "Food Storyteller",
+  image: require("../assets/images/contributor.jpg"),
+  bio: "Exploring and sharing Nigerian recipes, food traditions and the stories behind them.",
+  about:
+    "Amaka is a food lover and home cook passionate about preserving and sharing Nigerian food culture. She creates easy-to-follow recipes, explores regional dishes, and tells the stories that keep our food traditions alive.",
+  specialties: "Rice dishes, soups, traditional classics",
+  interests: "Food history, seasonal ingredients, family recipes",
+  quote:
+    "Good food connects us — to our families, our regions, and our shared history.",
+};

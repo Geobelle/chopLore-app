@@ -10,14 +10,9 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { quickLore } from "../../../../../constants/staticData";
+import { contributor, quickLore } from "../../../../../constants/staticData";
 
 // Temporary hard-coded contributor
-const contributor = {
-  name: "Amaka Ibala",
-  role: "Food Storyteller",
-  image: require("../../../../../assets/images/contributor.jpg"),
-};
 
 const StoryDetails = () => {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -111,45 +106,58 @@ const StoryDetails = () => {
           </View>
         </View>
 
-        {/* Story Information & Contributor */}
-        <View className="flex-row items-center justify-between my-4">
-          <View className="flex-1 gap-2">
-            <View className="flex-row items-center gap-2">
-              <Ionicons name="location-outline" size={18} color="#873F30" />
+        {/* Story Information */}
+        <View className="flex-row items-center gap-6 my-5">
+          <View className="flex-row items-center gap-2 flex-1">
+            <Ionicons name="location-outline" size={20} color="#873F30" />
 
-              <Text className="text-primary font-body-medium text-sm">
-                {regionLabel}
-              </Text>
-            </View>
-
-            <View className="flex-row items-center gap-2">
-              <Ionicons name="time-outline" size={18} color="#873F30" />
-
-              <Text className="text-primary font-body-medium text-sm">
-                {selectedStory.time}
-              </Text>
-            </View>
+            <Text className="text-primary font-body-medium text-sm flex-1">
+              {regionLabel}
+            </Text>
           </View>
 
-          {/* Contributor */}
           <View className="flex-row items-center gap-2">
+            <Ionicons name="time-outline" size={20} color="#873F30" />
+
+            <Text className="text-primary font-body-medium text-sm">
+              {selectedStory.time}
+            </Text>
+          </View>
+        </View>
+
+        {/* Story Contributor */}
+        <Pressable
+          onPress={() => router.push("/contributor/2")}
+          className="mt-2 mb-6 p-4 rounded-2xl bg-card"
+        >
+          <View className="flex-row items-center justify-between mb-3">
+            <Text className="text-sm font-body-semibold text-secondary">
+              STORY CONTRIBUTOR
+            </Text>
+
+            <Ionicons name="ribbon-outline" size={20} color="#C77B50" />
+          </View>
+
+          <View className="flex-row items-center gap-3">
             <Image
               source={contributor.image}
-              className="w-11 h-11 rounded-full"
+              className="w-14 h-14 rounded-full"
               resizeMode="cover"
             />
 
-            <View>
-              <Text className="font-body-semibold text-text text-sm">
+            <View className="flex-1">
+              <Text className="text-lg font-heading-bold text-primary">
                 {contributor.name}
               </Text>
 
-              <Text className="font-body text-muted text-xs">
+              <Text className="text-sm font-body-medium text-muted">
                 {contributor.role}
               </Text>
             </View>
+
+            <Ionicons name="chevron-forward" size={20} color="#C77B50" />
           </View>
-        </View>
+        </Pressable>
 
         {/* Main Story */}
         <View className="">

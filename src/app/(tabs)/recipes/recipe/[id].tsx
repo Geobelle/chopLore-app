@@ -14,6 +14,12 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { recipes } from "../../../../../constants/staticData";
 
+const contributor = {
+  name: "Amaka Ibala",
+  role: "Food Storyteller",
+  image: require("../../../../../assets/images/contributor.jpg"),
+};
+
 const Recipe = () => {
   const { id } = useLocalSearchParams<{
     id: string;
@@ -98,6 +104,39 @@ const Recipe = () => {
               {selectedRecipe?.description}
             </Text>
           </View>
+          {/* Contributor */}
+          <Pressable
+            onPress={() => router.push("/contributor/2")}
+            className="mt-6 p-4 rounded-2xl bg-card"
+          >
+            <View className="flex-row items-center justify-between mb-3">
+              <Text className="text-sm font-body-semibold text-secondary">
+                RECIPE CONTRIBUTOR
+              </Text>
+
+              <Ionicons name="ribbon-outline" size={20} color="#C77B50" />
+            </View>
+
+            <View className="flex-row items-center gap-3">
+              <Image
+                source={contributor.image}
+                className="w-14 h-14 rounded-full"
+                resizeMode="cover"
+              />
+
+              <View className="flex-1">
+                <Text className="text-lg font-heading-bold text-primary">
+                  {contributor.name}
+                </Text>
+
+                <Text className="text-sm font-body-medium text-muted">
+                  {contributor.role}
+                </Text>
+              </View>
+
+              <Ionicons name="chevron-forward" size={20} color="#C77B50" />
+            </View>
+          </Pressable>
           <View className="mt-4">
             <Text className="text-2xl font-heading-bold text-primary">
               Ingredients
