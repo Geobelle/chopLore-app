@@ -55,12 +55,6 @@ export default function TabsLayout() {
           }}
         />
       ))}
-      <Tabs.Screen
-        name="contributor"
-        options={{
-          href: null,
-        }}
-      />
     </Tabs>
   );
 }
